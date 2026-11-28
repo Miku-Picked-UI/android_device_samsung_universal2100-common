@@ -234,9 +234,9 @@
       "Name": "GPUPowerPolicy",
       "Path": "/sys/devices/platform/18500000.mali/power_policy",
       "Values": [
-        "coarse_demand",
-        "always_on"
+        "coarse_demand"
       ],
+      "DefaultIndex": 0,
       "ResetOnInit": true
     },
     {
@@ -667,18 +667,6 @@
       "Node": "ChargingSiop",
       "Duration": 0,
       "Value": "0"
-    },
-    {
-      "PowerHint": "THERMAL_SKIN_SEVERE",
-      "Node": "CPUMaxFreq",
-      "Duration": 0,
-      "Value": "2184000"
-    },
-    {
-      "PowerHint": "THERMAL_SKIN_SEVERE",
-      "Node": "GPUMaxFreq",
-      "Duration": 0,
-      "Value": "585000"
     },
     {
       "PowerHint": "THERMAL_SKIN_CRITICAL",
