@@ -160,7 +160,7 @@
                 2.0
             ],
             "VrThreshold": "NAN",
-            "Multiplier": 1,
+            "Multiplier": 0.001,
             "Monitor": true,
             "SendCallback": true,
             "SendPowerHint": true,
