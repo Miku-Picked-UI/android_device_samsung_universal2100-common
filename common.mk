@@ -79,7 +79,7 @@ $(call soong_config_set,brcm_libbt,custom_bt_config,//$(COMMON_PATH):exynos2100.
 
 # Charger
 PRODUCT_PACKAGES += \
-    charger_res_images_vendor
+    miku_charger_res_images_vendor
 
 # Camera
 PRODUCT_PACKAGES += \
