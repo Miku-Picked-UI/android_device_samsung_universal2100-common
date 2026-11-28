@@ -129,6 +129,43 @@
             ],
             "VrThreshold": "NAN",
             "Multiplier": 0.001
+        },
+        {
+            "Name": "SKIN",
+            "Type": "SKIN",
+            "VirtualSensor": true,
+            "Formula": "WEIGHTED_AVG",
+            "Combination": [
+                "battery"
+            ],
+            "Coefficient": [
+                1.0
+            ],
+            "HotThreshold": [
+                "NAN",
+                39.0,
+                41.0,
+                43.0,
+                46.0,
+                50.0,
+                55.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                1.5,
+                1.5,
+                1.5,
+                2.0,
+                2.0,
+                2.0
+            ],
+            "VrThreshold": "NAN",
+            "Multiplier": 1,
+            "Monitor": true,
+            "SendCallback": true,
+            "SendPowerHint": true,
+            "PollingDelay": 5000,
+            "PassiveDelay": 2000
         }
     ],
     "CoolingDevices": [

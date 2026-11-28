@@ -235,9 +235,22 @@
       "Path": "/sys/devices/platform/18500000.mali/power_policy",
       "Values": [
         "coarse_demand",
-        "always_on",
-        "adaptive"
+        "always_on"
       ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "ChargingSiop",
+      "Path": "/sys/class/power_supply/battery/siop_level",
+      "Values": [
+        "0",
+        "30",
+        "100"
+      ],
+      "Comments": [
+        "0 => Pause charging while hot, 30 => Slow trickle, 100 => Normal charging"
+      ],
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
@@ -309,7 +322,7 @@
       "PowerHint": "INTERACTIVE",
       "Node": "GPUPowerPolicy",
       "Duration": 0,
-      "Value": "adaptive"
+      "Value": "coarse_demand"
     },
     {
       "PowerHint": "INTERACTIVE",
@@ -636,6 +649,72 @@
       "Node": "GPUMinFreq",
       "Duration": 0,
       "Value": "403000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_LIGHT",
+      "Node": "ChargingSiop",
+      "Duration": 0,
+      "Value": "30"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_MODERATE",
+      "Node": "ChargingSiop",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_SEVERE",
+      "Node": "ChargingSiop",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_SEVERE",
+      "Node": "CPUMaxFreq",
+      "Duration": 0,
+      "Value": "2184000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_SEVERE",
+      "Node": "GPUMaxFreq",
+      "Duration": 0,
+      "Value": "585000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_CRITICAL",
+      "Node": "ChargingSiop",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_CRITICAL",
+      "Node": "CPUMaxFreq",
+      "Duration": 0,
+      "Value": "1768000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_CRITICAL",
+      "Node": "GPUMaxFreq",
+      "Duration": 0,
+      "Value": "494000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_EMERGENCY",
+      "Node": "ChargingSiop",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_EMERGENCY",
+      "Node": "CPUMaxFreq",
+      "Duration": 0,
+      "Value": "1768000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN_EMERGENCY",
+      "Node": "GPUMaxFreq",
+      "Duration": 0,
+      "Value": "494000"
     }
   ]
 }
