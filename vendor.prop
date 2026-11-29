@@ -120,9 +120,6 @@ vendor.powerhal.disp.idle_support=false
 # false (libperfmgr treats an unset EnableProperty as true). perf-profile flips it.
 vendor.powerhal.profile.performance=false
 
-## Offline charger
-ro.charger.enable_suspend=false
-
 ## NFC
 ro.camera.notify_nfc=1
 ro.vendor.nfc.feature.chipname=NXP_SN100U
