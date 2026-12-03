@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Miku-Picked UI
+  SPDX-License-Identifier: Apache-2.0
+
+  iPhone Taptic Engine / Google Pixel haptic feedback mapping for Galaxy S21 (Exynos 2100 LRA).
+  Uses Android 16's native HapticFeedbackCustomization primitive compositions backed by our
+  upgraded Samsung Vibrator AIDL HAL (CAP_COMPOSE_EFFECTS).
+-->
+<haptic-feedback-constants>
+    <!-- LONG_PRESS (0): signature iOS Haptic Touch weighted pop -->
+    <constant id="0">
+        <vibration-effect>
+            <primitive-effect name="thud" scale="0.82"/>
+            <primitive-effect name="click" scale="0.72" delayMs="12"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- VIRTUAL_KEY (1): crisp Taptic tap -->
+    <constant id="1">
+        <vibration-effect>
+            <primitive-effect name="click" scale="0.82"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- KEYBOARD_TAP / KEYBOARD_PRESS (3): tight iPhone Taptic keyboard tap -->
+    <constant id="3">
+        <vibration-effect>
+            <primitive-effect name="click" scale="0.62"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- CLOCK_TICK (4): precision watch-crown detent -->
+    <constant id="4">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.36"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- CALENDAR_DATE (5) -->
+    <constant id="5">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.55"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- CONTEXT_CLICK (6) -->
+    <constant id="6">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.65"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- KEYBOARD_RELEASE (7): whisper-light key lift -->
+    <constant id="7">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.22"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- VIRTUAL_KEY_RELEASE (8) -->
+    <constant id="8">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.28"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- TEXT_HANDLE_MOVE (9): delicate character step -->
+    <constant id="9">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.28"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- DRAG_CROSSING (11) -->
+    <constant id="11">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.34"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- GESTURE_START (12) -->
+    <constant id="12">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.58"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- GESTURE_END (13) -->
+    <constant id="13">
+        <vibration-effect>
+            <primitive-effect name="click" scale="0.74"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- CONFIRM (16): crisp iOS Taptic success double-tap -->
+    <constant id="16">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.55"/>
+            <primitive-effect name="click" scale="0.95" delayMs="44"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- REJECT (17): crisp iOS Taptic error double-thud + decay -->
+    <constant id="17">
+        <vibration-effect>
+            <primitive-effect name="thud" scale="0.82"/>
+            <primitive-effect name="thud" scale="0.96" delayMs="48"/>
+            <primitive-effect name="low_tick" scale="0.65" delayMs="44"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- SCROLL_TICK (18) -->
+    <constant id="18">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.32"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- SCROLL_ITEM_FOCUS (19) -->
+    <constant id="19">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.52"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- SCROLL_LIMIT (20): solid boundary thud -->
+    <constant id="20">
+        <vibration-effect>
+            <primitive-effect name="thud" scale="0.68"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- TOGGLE_ON (21): crisp ascending switch snap -->
+    <constant id="21">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.62"/>
+            <primitive-effect name="click" scale="0.55" delayMs="14"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- TOGGLE_OFF (22): soft mechanical switch drop -->
+    <constant id="22">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.48"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- GESTURE_THRESHOLD_ACTIVATE (23): water back arrow snap -->
+    <constant id="23">
+        <vibration-effect>
+            <primitive-effect name="click" scale="0.78"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- GESTURE_THRESHOLD_DEACTIVATE (24): water back arrow release -->
+    <constant id="24">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.42"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- DRAG_START (25): weighted pickup -->
+    <constant id="25">
+        <vibration-effect>
+            <primitive-effect name="thud" scale="0.78"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- SEGMENT_TICK (26): precision slider / picker detent -->
+    <constant id="26">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.36"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- SEGMENT_FREQUENT_TICK (27): fine continuous slider texture -->
+    <constant id="27">
+        <vibration-effect>
+            <primitive-effect name="low_tick" scale="0.24"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- BIOMETRIC_CONFIRM (10004): crisp iOS FaceID/TouchID unlock double-tap -->
+    <constant id="10004">
+        <vibration-effect>
+            <primitive-effect name="tick" scale="0.60"/>
+            <primitive-effect name="click" scale="0.96" delayMs="42"/>
+        </vibration-effect>
+    </constant>
+
+    <!-- BIOMETRIC_REJECT (10005): crisp iOS FaceID/TouchID error bounce -->
+    <constant id="10005">
+        <vibration-effect>
+            <primitive-effect name="thud" scale="0.85"/>
+            <primitive-effect name="thud" scale="1.00" delayMs="48"/>
+            <primitive-effect name="low_tick" scale="0.65" delayMs="44"/>
+        </vibration-effect>
+    </constant>
+</haptic-feedback-constants>
